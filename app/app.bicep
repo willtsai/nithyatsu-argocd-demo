@@ -146,3 +146,4 @@ resource resultContainer 'Radius.Compute/containers@2025-08-01-preview' = {
     codeReference: 'https://github.com/nithyatsu/example-voting-app/blob/main/result/server.js#L89'
   }
 }
+output broken string = doesNotExist
